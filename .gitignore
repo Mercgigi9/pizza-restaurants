@@ -1,0 +1,14 @@
+_pycache_/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+instance/
+.pytest_cache/
+*.db
+*.sqlite3
+.env
+migrations/
+Pipfile.lock
